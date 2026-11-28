@@ -9,11 +9,9 @@ The following paths are extracted:
 - `src/api/`
 - `src/core/`
 - `src/include/`
-- `src/netif/`
+- `src/netif/` with `src/netif/ppp/`
 - `src/apps/http/`
 - `src/apps/lwiperf/`
 - `src/apps/mdns/`
-- `src/apps/lwiperf/`
-- `src/apps/lwiperf/`
 
 This repository is updated periodically by Github Actions.

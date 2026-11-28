@@ -20,7 +20,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           wget -qL https://raw.githubusercontent.com/modm-ext/partial/main/partial.py
-          python3 partial.py -v lwip-tcpip/lwip "COPYING" "src/api/*.c" "src/core/**/*.c" "src/include/**/*.h" "src/netif/*.c" "src/apps/http/*.c" "src/apps/lwiperf/*.c" "src/apps/mdns/*.c" "src/apps/lwiperf/*.c" "src/apps/lwiperf/*.c"
+          python3 partial.py -v lwip-tcpip/lwip "COPYING" "src/api/*.c" "src/core/**/*.c" "src/include/**/*.h" "src/netif/*.c" "src/netif/ppp/*.c" "src/apps/http/*.c" "src/apps/lwiperf/*.c" "src/apps/mdns/*.c"
       - name: Git push
         run: |
           git push origin main
